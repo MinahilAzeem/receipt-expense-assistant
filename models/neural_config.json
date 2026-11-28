@@ -1,0 +1,6 @@
+{
+  "input_size": 128,
+  "hidden_size": 64,
+  "second_hidden_size": 32,
+  "output_size": 5
+}
